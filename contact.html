@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact et devis | Rimella &amp; Console SA, Vevey</title>
+<meta name="description" content="Contactez Rimella &amp; Console SA à Vevey : formulaire de devis, téléphone 021 921 15 09, adresse et horaires.">
+<meta property="og:title" content="Contact et devis | Rimella &amp; Console SA, Vevey">
+<meta property="og:description" content="Contactez Rimella &amp; Console SA à Vevey : formulaire de devis, téléphone 021 921 15 09, adresse et horaires.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/immeuble-balcons.jpg">
+<meta name="theme-color" content="#1F2124">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="entete"><div class="wrap entete-in">
+<a class="marque" href="index.html"><img src="images/logo.png" alt="" width="48" height="48"><span>Rimella &amp; Console SA</span></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span></button>
+<nav id="menu" class="menu" aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="prestations.html">Prestations</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="deroulement.html">Déroulement</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li class="menu-tel"><a href="tel:+41219211509">Appeler le 021 921 15 09</a></li></ul></nav>
+<a class="btn btn-tel" href="tel:+41219211509">021 921 15 09</a>
+</div></header>
+<main id="contenu">
+<section class="tete-page sombre"><div class="wrap"><h1>Contact</h1><p>Décrivez votre projet, nous vous répondons avec un devis. Pour une intervention, appelez-nous.</p></div><div class="bande" aria-hidden="true"></div></section>
+<section class="bloc"><div class="wrap contact-grid">
+<div><h2>Demande de devis</h2>
+<!-- À COMPLÉTER : remplacer VOTRE_ID par l’identifiant du formulaire sur formspree.io. En attendant, le formulaire ouvre la messagerie du visiteur. -->
+<form id="form-devis" action="https://formspree.io/f/VOTRE_ID" method="POST" novalidate>
+<div class="duo"><div class="champ"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="name" required></div>
+<div class="champ"><label for="telephone">Téléphone <span class="opt">(facultatif)</span></label><input id="telephone" name="telephone" type="tel" autocomplete="tel"></div></div>
+<div class="champ"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div class="duo"><div class="champ"><label for="projet">Type de projet</label><select id="projet" name="projet" required><option value="">Choisir</option><option>Démolition</option><option>Terrassements</option><option>Maçonnerie</option><option>Béton armé</option><option>Génie civil</option><option>Entreprise générale</option><option>Aménagement extérieur</option><option>Autre</option></select></div>
+<div class="champ"><label for="delai">Délai souhaité</label><select id="delai" name="delai" required><option value="">Choisir</option><option>Urgent</option><option>Moins d’un mois</option><option>1 à 3 mois</option><option>Plus de 3 mois</option><option>Je ne sais pas encore</option></select></div></div>
+<div class="champ"><label for="budget">Budget approximatif <span class="opt">(facultatif)</span></label><select id="budget" name="budget"><option value="">Je préfère ne pas le préciser</option><option>Moins de 50’000 CHF</option><option>50’000 à 200’000 CHF</option><option>200’000 à 500’000 CHF</option><option>Plus de 500’000 CHF</option></select></div>
+<div class="champ"><label for="message">Votre projet</label><textarea id="message" name="message" required></textarea></div>
+<input class="piege" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="champ consent"><input id="consent" type="checkbox" name="consent" required><label for="consent" style="font-weight:400;margin:0">J’accepte que mes données servent à répondre à ma demande. <a href="mentions-legales.html#donnees">En savoir plus</a></label></div>
+<button class="btn" type="submit">Envoyer ma demande</button>
+<p class="msg" id="form-msg" role="status"></p>
+</form></div>
+<aside class="coord">
+<h2>Adresse</h2>
+<address>Rimella &amp; Console SA<br>Avenue de Corsier 10<br>1800 Vevey</address>
+<p style="margin-top:.5rem"><a href="https://www.google.com/maps/dir/?api=1&destination=46.467193,6.843976">Itinéraire sur Google Maps</a></p>
+<h2>Téléphone et e-mail</h2>
+<p style="margin:0"><a href="tel:+41219211509">021 921 15 09</a><br><a href="mailto:info@rimella-console.ch">info@rimella-console.ch</a></p>
+<h2>Horaires</h2>
+<table class="horaires"><tbody>
+<tr><td>Lundi au vendredi</td><td>7h30 à 12h00, 13h30 à 17h00</td></tr>
+<tr><td>Samedi, dimanche</td><td>Fermé</td></tr></tbody></table>
+<p class="statut-horaire"></p>
+<p style="margin-top:.7rem">Interventions 24h/24.</p>
+</aside></div>
+<div class="wrap carte-map"><iframe title="Carte : Avenue de Corsier 10, Vevey" loading="lazy" src="https://www.google.com/maps?q=46.467193,6.843976&amp;z=16&amp;output=embed"></iframe></div>
+</section>
+</main>
+<footer class="pied">
+<div class="bande" aria-hidden="true"></div>
+<div class="wrap pied-grid">
+<div><h2>Rimella &amp; Console SA</h2>
+<p>Entreprise de construction à Vevey : démolition, terrassements, maçonnerie, béton armé et génie civil.</p></div>
+<div><h2>Contact</h2>
+<address>Avenue de Corsier 10<br>1800 Vevey<br>
+<a href="tel:+41219211509">021 921 15 09</a><br><a href="mailto:info@rimella-console.ch">info@rimella-console.ch</a></address></div>
+<div><h2>Horaires</h2>
+<p>Lundi au vendredi<br>7h30 à 12h00, 13h30 à 17h00<br>Samedi et dimanche : fermé</p>
+<p>Interventions 24h/24</p></div>
+</div>
+<div class="wrap bas"><p style="margin:0;max-width:none">© 2026 Rimella &amp; Console SA. <a href="mentions-legales.html">Mentions légales</a></p></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

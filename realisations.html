@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réalisations | Rimella &amp; Console SA, Vevey</title>
+<meta name="description" content="Photos de chantiers et d’ouvrages de Rimella &amp; Console SA : immeubles, villas, aménagements extérieurs, chantiers.">
+<meta property="og:title" content="Réalisations | Rimella &amp; Console SA, Vevey">
+<meta property="og:description" content="Photos de chantiers et d’ouvrages de Rimella &amp; Console SA : immeubles, villas, aménagements extérieurs, chantiers.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/immeuble-balcons.jpg">
+<meta name="theme-color" content="#1F2124">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="entete"><div class="wrap entete-in">
+<a class="marque" href="index.html"><img src="images/logo.png" alt="" width="48" height="48"><span>Rimella &amp; Console SA</span></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span></button>
+<nav id="menu" class="menu" aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="prestations.html">Prestations</a></li><li><a href="realisations.html" aria-current="page">Réalisations</a></li><li><a href="deroulement.html">Déroulement</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="contact.html">Contact</a></li><li class="menu-tel"><a href="tel:+41219211509">Appeler le 021 921 15 09</a></li></ul></nav>
+<a class="btn btn-tel" href="tel:+41219211509">021 921 15 09</a>
+</div></header>
+<main id="contenu">
+<section class="tete-page sombre"><div class="wrap"><h1>Réalisations</h1><p>Chantiers et ouvrages en photos. Cliquez sur une image pour l’agrandir.</p></div><div class="bande" aria-hidden="true"></div></section>
+<section class="bloc"><div class="wrap">
+<div class="filtres" role="group" aria-label="Filtrer par catégorie">
+<button type="button" data-filtre="tous" aria-pressed="true">Tous</button>
+<button type="button" data-filtre="immeubles" aria-pressed="false">Immeubles</button>
+<button type="button" data-filtre="villas" aria-pressed="false">Villas</button>
+<button type="button" data-filtre="exterieur" aria-pressed="false">Extérieur</button>
+<button type="button" data-filtre="chantiers" aria-pressed="false">Chantiers</button>
+</div>
+<p class="compte" id="compte" aria-live="polite"></p>
+<!-- À COMPLÉTER pour chaque réalisation : lieu, année, travaux réalisés. -->
+<ul class="grille" id="grille"><li data-cat="immeubles"><button class="carte" type="button" data-src="images/immeuble-balcons.jpg" data-alt="Immeuble de plusieurs étages avec balcons et porte de garage, parking devant" data-titre="Immeuble avec balcons et garage">
+<img src="images/immeuble-balcons.jpg" alt="Immeuble de plusieurs étages avec balcons et porte de garage, parking devant" loading="lazy"><span class="legende"><strong>Immeuble avec balcons et garage</strong><span>Immeubles</span></span></button></li><li data-cat="villas"><button class="carte" type="button" data-src="images/villa-briques.jpg" data-alt="Villa blanche avec un mur en briques brunes à l’entrée" data-titre="Villa avec mur en briques">
+<img src="images/villa-briques.jpg" alt="Villa blanche avec un mur en briques brunes à l’entrée" loading="lazy"><span class="legende"><strong>Villa avec mur en briques</strong><span>Villas</span></span></button></li><li data-cat="exterieur"><button class="carte" type="button" data-src="images/piscine-terrasse.jpg" data-alt="Piscine rectangulaire entourée d’une terrasse en bois et d’une pelouse" data-titre="Piscine et terrasse en bois">
+<img src="images/piscine-terrasse.jpg" alt="Piscine rectangulaire entourée d’une terrasse en bois et d’une pelouse" loading="lazy"><span class="legende"><strong>Piscine et terrasse en bois</strong><span>Extérieur</span></span></button></li><li data-cat="immeubles"><button class="carte" type="button" data-src="images/batiment-facade.jpg" data-alt="Bâtiment à grandes fenêtres au bord d’une pelouse" data-titre="Bâtiment à façade vitrée">
+<img src="images/batiment-facade.jpg" alt="Bâtiment à grandes fenêtres au bord d’une pelouse" loading="lazy"><span class="legende"><strong>Bâtiment à façade vitrée</strong><span>Immeubles</span></span></button></li><li data-cat="chantiers"><button class="carte" type="button" data-src="images/tranchee-chantier.jpg" data-alt="Tranchée ouverte entourée de barrières rouges et blanches dans un parc" data-titre="Tranchée sécurisée">
+<img src="images/tranchee-chantier.jpg" alt="Tranchée ouverte entourée de barrières rouges et blanches dans un parc" loading="lazy"><span class="legende"><strong>Tranchée sécurisée</strong><span>Chantiers</span></span></button></li><li data-cat="chantiers"><button class="carte" type="button" data-src="images/fouille-chantier.jpg" data-alt="Un ouvrier dans une fouille de bâtiment recouverte de bâches" data-titre="Fouille de bâtiment">
+<img src="images/fouille-chantier.jpg" alt="Un ouvrier dans une fouille de bâtiment recouverte de bâches" loading="lazy"><span class="legende"><strong>Fouille de bâtiment</strong><span>Chantiers</span></span></button></li></ul>
+</div></section>
+<dialog class="lb" id="lb" aria-label="Visionneuse de photos"><div class="lb-in">
+<button class="fermer" type="button" aria-label="Fermer">×</button>
+<button class="prec" type="button" aria-label="Photo précédente">‹</button>
+<img src="" alt="">
+<button class="suiv" type="button" aria-label="Photo suivante">›</button>
+<p class="lb-legende"></p></div></dialog>
+<section class="devis"><div class="wrap">
+<div><h2>Un projet de construction ?</h2><p>Décrivez-le-nous, nous vous répondons avec un devis.</p></div>
+<div class="actions"><a class="btn btn-clair" href="contact.html">Demander un devis</a><a class="btn btn-contour" href="tel:+41219211509">Appeler le 021 921 15 09</a></div>
+</div></section>
+</main>
+<footer class="pied">
+<div class="bande" aria-hidden="true"></div>
+<div class="wrap pied-grid">
+<div><h2>Rimella &amp; Console SA</h2>
+<p>Entreprise de construction à Vevey : démolition, terrassements, maçonnerie, béton armé et génie civil.</p></div>
+<div><h2>Contact</h2>
+<address>Avenue de Corsier 10<br>1800 Vevey<br>
+<a href="tel:+41219211509">021 921 15 09</a><br><a href="mailto:info@rimella-console.ch">info@rimella-console.ch</a></address></div>
+<div><h2>Horaires</h2>
+<p>Lundi au vendredi<br>7h30 à 12h00, 13h30 à 17h00<br>Samedi et dimanche : fermé</p>
+<p>Interventions 24h/24</p></div>
+</div>
+<div class="wrap bas"><p style="margin:0;max-width:none">© 2026 Rimella &amp; Console SA. <a href="mentions-legales.html">Mentions légales</a></p></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
